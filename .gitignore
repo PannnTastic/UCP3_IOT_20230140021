@@ -1,0 +1,6 @@
+*.pdf
+node_modules/
+.parcel-cache/
+.tmp/
+dist/
+.yaml
