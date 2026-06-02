@@ -1,2 +1,2 @@
 ### Screenshot
-[Screenshot](screenshot/UCP3-Chart-Sensor-IoT.png)
+(screenshot/UCP3-Chart-Sensor-IoT.png)
